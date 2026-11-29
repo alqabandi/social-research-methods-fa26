@@ -172,13 +172,13 @@ Microsoft Teams
     <tr>
       <td class="week">١٢</td>
       <td>٢٩ نوفمبر–٣ ديسمبر</td>
-      <td>المنهج التجريبي (١)<br>المنهج التجريبي (٢–٣)</td>
+      <td><a href="slides/chapter_09_slides.html">أساليب غير مباشرة لجمع البيانات — الفصل التاسع كاملًا — HTML</a> · <a href="slides/chapter_09_slides.pdf">PDF</a></td>
       <td></td>
     </tr>
     <tr>
       <td class="week">١٣</td>
       <td>٦–١٠ ديسمبر</td>
-      <td></td>
+      <td>المنهج التجريبي (١)<br>المنهج التجريبي (٢–٣)</td>
       <td class="deadline">التسليم ٤ · الثلاثاء ٨ ديسمبر، ١١:٥٩ مساءً<br>أداة جمع البيانات ومجتمع الدراسة والمعاينة والأخلاقيات</td>
     </tr>
     <tr>
