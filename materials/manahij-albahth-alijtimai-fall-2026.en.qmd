@@ -6,7 +6,7 @@ date: last-modified
 date-format: "D MMMM YYYY"
 lang: en
 dir: ltr
-translation-source-sha256: "3908583416a62f54b7ac50683381497c65bced85eefcaf8c4a2b49002aa08319"
+translation-source-sha256: "0b1489825cf3a20c63510c5f6919ab33087ee6e54837ea832a74a094131c12e6"
 language:
   title-block-author-single: "Course Instructor"
   title-block-author-plural: "Course Instructors"
@@ -391,7 +391,7 @@ I may adjust topics, activities, or dates in response to university announcement
 | **10** | 15-19 November | <!-- Chapter 6 -->[Sampling (2-3) — Complete Chapter 6 — HTML](../slides/chapter_06_slides.html) · [PDF](../slides/chapter_06_slides.pdf) |  |
 | **11** | 22-26 November | <!-- Chapter 7 -->[Social Surveys (1-2) — Chapter 7 — HTML](../slides/chapter_07_slides.html) · [PDF](../slides/chapter_07_slides.pdf) |  |
 | **12** | 29 November-3 December | <!-- Chapter 9 -->[Indirect Methods of Data Collection — Complete Chapter 9 — HTML](../slides/chapter_09_slides.html) · [PDF](../slides/chapter_09_slides.pdf) |  |
-| **13** | 6-10 December | <!-- Chapter 10 in the reference -->The Experimental Method (1)<br><!-- Chapter 10 in the reference -->The Experimental Method (2-3) | **Submission 4 (Tuesday, 8 December, 11:59 p.m.): Data Collection Instrument, Study Population, Sampling, and Ethics** |
+| **13** | 6-10 December | <!-- Chapter 10 -->[The Experimental Method — Complete Chapter 10 — HTML](../slides/chapter_10_slides.html) · [PDF](../slides/chapter_10_slides.pdf) | **Submission 4 (Tuesday, 8 December, 11:59 p.m.): Data Collection Instrument, Study Population, Sampling, and Ethics** |
 | **14** | 13-17 December | Presentations, discussions, and justification of method selection and alternatives | **Written Research Proposal Due — 15% (Sunday, 13 December, 11:59 p.m.)**<br>**Presentations and Oral Discussion**<br>Attendance and peer assessment are required in both sessions |
 | **15** | 20-21 December | Course synthesis, final review, and semester close |  |
 | **Examination Period** | Saturday, 2 January 2027, 9:00–11:00 a.m. | Final examination | **Final Exam — 25%** |

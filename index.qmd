@@ -178,7 +178,7 @@ Microsoft Teams
     <tr>
       <td class="week">١٣</td>
       <td>٦–١٠ ديسمبر</td>
-      <td>المنهج التجريبي (١)<br>المنهج التجريبي (٢–٣)</td>
+      <td><a href="slides/chapter_10_slides.html">المنهج التجريبي — الفصل العاشر كاملًا — HTML</a> · <a href="slides/chapter_10_slides.pdf">PDF</a></td>
       <td class="deadline">التسليم ٤ · الثلاثاء ٨ ديسمبر، ١١:٥٩ مساءً<br>أداة جمع البيانات ومجتمع الدراسة والمعاينة والأخلاقيات</td>
     </tr>
     <tr>
